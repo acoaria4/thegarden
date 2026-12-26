@@ -1,0 +1,10 @@
+# Large originals and earlier drafts stay on this computer
+mockups/
+plans/draw_plans.py
+plans/draw_plans_v2.py
+plans/mask_first_floor.py
+plans/ground-floor.png
+plans/first-floor.png
+plans/*-v2.png
+__pycache__/
+.claude/

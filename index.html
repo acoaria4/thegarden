@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play centre concept</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="A colourful indoor play centre for babies to age 10. Walk around it in 3D, step inside the rooms and see the floor plans.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Play centre concept">
+<meta property="og:description" content="A colourful indoor play centre for babies to age 10. Walk around it in 3D and step inside the rooms.">
+<meta property="og:url" content="https://acoaria4.github.io/thegarden/">
+<meta property="og:image" content="https://acoaria4.github.io/thegarden/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#12302f;--teal:#0b6e6b;--coral:#c8401f;--pink:#f9c9dc;--sun:#ffc94a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,.rooms a,.go,dd{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:700;line-height:1.08}
+h1{font-size:clamp(34px,5vw,54px);margin:0}
+h2{font-size:clamp(27px,3.4vw,38px);margin:0 0 .5em}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.top{background:var(--teal);color:#fff;padding-block:clamp(22px,3vw,38px)}
+.top .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+.top p{margin-top:8px;font-size:18px}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:8px 28px;border-radius:28px;background:var(--sun);color:var(--ink);font-size:21px;text-decoration:none}
+.go:hover{background:#ffd873}
+.hero img{width:100%;height:clamp(300px,68vh,760px);object-fit:cover}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:0}
+dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+dd{margin:0;font-size:clamp(32px,4.4vw,52px);color:var(--coral)}
+.pink{background:var(--pink)}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:26px 0 0;list-style:none}
+.rooms a{display:flex;align-items:end;min-height:112px;padding:16px 18px;border-radius:16px;font-size:22px;text-decoration:none;color:#fff;background:var(--c)}
+.rooms a:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center;gap:clamp(24px,4vw,56px)}
+.split img{border-radius:18px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:26px}
+figure{margin:0}
+figure img{border:1px solid #d5dedd;border-radius:12px}
+figcaption{margin-top:8px}
+footer{background:var(--teal);color:#fff}
+@media(max-width:760px){dl,.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.plans{grid-template-columns:minmax(0,1fr)}.hero img{height:auto}.rooms a{min-height:88px;font-size:19px}.go{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+ <div><h1>A play centre for little ones</h1><p>Indoor play for babies to age 10, with a garden, a party hall and a lounge for parents.</p></div>
+ <a class="go" href="model/">Open the 3D model</a>
+</div></header>
+<div class="hero"><img src="images/exterior.jpg" srcset="images/exterior-small.jpg 1000w, images/exterior.jpg 2000w" sizes="100vw" width="2000" height="1333" alt="The two-storey play centre on a street corner, with colourful patterned screens, a turquoise tiled lift tower, a fenced garden and parking under the first floor"></div>
+<main>
+<section class="band"><dl class="in">
+ <div><dt>children at a time</dt><dd>35–45</dd></div>
+ <div><dt>sq ft over two floors</dt><dd>4,665</dd></div>
+ <div><dt>sq ft of garden</dt><dd>440</dd></div>
+ <div><dt>cars, plus 6 two-wheelers</dt><dd>6</dd></div>
+</dl></section>
+<section class="band pink"><div class="in">
+ <h2>Step inside in 3D</h2>
+ <p>Pick a place to start. Drag to look around, and pinch or scroll to zoom.</p>
+ <ul class="rooms">
+  <li><a style="--c:#0b6e6b" href="model/#outside">Outside</a></li>
+  <li><a style="--c:#b63a1c" href="model/#climbing">Climbing hall</a></li>
+  <li><a style="--c:#1b62a8" href="model/#art">Art room</a></li>
+  <li><a style="--c:#b02766" href="model/#party">Party hall</a></li>
+  <li><a style="--c:#4d6b12" href="model/#lounge">Parent lounge</a></li>
+  <li><a style="--c:#8a5200" href="model/#ground">Ground floor from above</a></li>
+ </ul>
+</div></section>
+<section class="band"><div class="in split">
+ <img src="images/art-room.jpg" loading="lazy" width="1500" height="1000" alt="Art room with round tables, wooden blocks, colourful stools and a building-block pattern on the wall">
+ <div><h2>A space for every age</h2><p>Babies, ages 2–5 and ages 5–10 each have their own area, with a calm shared space between them. The art and building room is for ages 4–10. Parents can watch the climbing hall from the lounge upstairs.</p></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="in">
+ <h2>Floor plans</h2><p>Tap a plan to see it full size.</p>
+ <div class="plans">
+  <figure><a href="plans/ground-floor-v3.png"><img src="plans/ground-floor-v3.png" loading="lazy" width="2720" height="2100" alt="Ground floor plan with play areas, cafe, art room, kitchen, garden and parking"></a><figcaption>Ground floor, 2,880 sq ft</figcaption></figure>
+  <figure><a href="plans/first-floor-v3.png"><img src="plans/first-floor-v3.png" loading="lazy" width="2720" height="2100" alt="First floor plan with party hall, parent lounge, office, store and toilets"></a><figcaption>First floor, 1,785 sq ft</figcaption></figure>
+ </div>
+</div></section>
+</main>
+<footer class="band"><div class="in"><p>This is an early concept. The pictures are computer-made, and the design may change before anything is built.</p></div></footer>
+</body>
+</html>
